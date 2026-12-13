@@ -1,0 +1,12 @@
+Task 2 submit panna GitHub steps
+
+1. Ungalukku GitHub account illai endraal indha official page-la create pannunga: https://github.com/signup
+2. Sign in pannitu https://github.com/new open pannunga.
+3. Repository name: yr-novatech-task-2-data-preprocessing
+4. Public select pannunga; Create repository click pannunga.
+5. Indha ZIP-ai extract pannitu, extracted folder-oda ulle irukkira files/folders-ai repository page-la upload files vazhiya upload pannunga. ZIP file-ai mattum upload panna vendam.
+6. Commit changes click pannunga. Repository address (https://github.com/ungal-username/yr-novatech-task-2-data-preprocessing) copy pannunga.
+7. Internship portal-la GitHub Repository URL field-la andha address paste pannunga.
+8. Data preprocessing-ku live deployment avasiyam illai; Live Project / Deployment URL field empty-a vidunga. Google Drive link optional. Notes-la dataset source UCI Adult, 48,842 source rows, 48,790 cleaned rows, 52 duplicates removed, missing values imputed, four derived features created nu sollunga.
+
+Upload pannumbodhu data/raw/adult.zip-um data/processed/adult_income_clean.csv-um include pannunga. README.md project explanation; preprocess.py runnable code; notebooks folder walkthrough; reports folder results.

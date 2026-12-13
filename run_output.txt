@@ -1,0 +1,13 @@
+UCI Adult Income preprocessing completed
+
+source_records: 48842
+exact_duplicates_removed: 52
+missing_cells_before_imputation: 6465
+cleaned_records: 48790
+cleaned_columns: 19
+missing_cells_after_cleaning: 0
+income_counts: {'<=50K': 37109, '>50K': 11681}
+iqr_outlier_counts_flagged_not_removed: {'age': 215, 'fnlwgt': 1453, 'education_num': 1787, 'capital_gain': 4035, 'capital_loss': 2282, 'hours_per_week': 13486}
+engineered_features: ['capital_net', 'has_capital_gain', 'age_group', 'hours_category']
+missing_value_policy: Numeric columns: median imputation; categorical columns: mode imputation.
+outlier_policy: IQR outliers are counted for review, not removed because extreme values can be valid.
